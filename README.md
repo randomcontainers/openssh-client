@@ -81,7 +81,7 @@ Not included: `sshd` and `ssh-keysign`; GSSAPI and Kerberos authentication, whic
 
 ## Default or slim
 
-OpenSSH's default image adds no other tools, so `latest` and `slim` are the same image, with the contents listed above. Use `latest` to run it and the `slim` tags as a base for your own image. The default image of [OpenTofu](https://github.com/randomcontainers/opentofu) includes this build of the OpenSSH client.
+OpenSSH's default image adds no other tools, so `latest` and `slim` are the same image, with the contents listed above. Use `latest` to run it and the `slim` tags as a base for your own image. The default images of [OpenTofu](https://github.com/randomcontainers/opentofu), [Terragrunt](https://github.com/randomcontainers/terragrunt) and [doctl](https://github.com/randomcontainers/doctl) include this build of the OpenSSH client.
 
 ## Tags
 
