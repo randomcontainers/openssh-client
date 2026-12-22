@@ -162,7 +162,7 @@ Before compiling, the build checks the tarball against the SHA-256 recorded in `
 
 ## Updates
 
-The project checks the `V_<major>_<minor>_P<n>` tags of [openssh/openssh-portable](https://github.com/openssh/openssh-portable) every 15 minutes. A release is picked up once it is 2 hours old and its tarball and signature are on cdn.openbsd.org; the wait is shorter than the usual 24 hours because most OpenSSH releases fix security issues. The new version and the tarball's SHA-256 are then committed to `package.yml` and the images are rebuilt. A release signed with a key that is not in `keys/openssh-release.gpg` fails to build until the key is added. Only the newest release is built; tags of older versions stay as they were last built.
+The project checks the `V_<major>_<minor>_P<n>` tags of [openssh/openssh-portable](https://github.com/openssh/openssh-portable) several times a day. A release is picked up once it is 2 hours old and its tarball and signature are on cdn.openbsd.org; the wait is shorter than the usual 24 hours because most OpenSSH releases fix security issues. The new version and the tarball's SHA-256 are then committed to `package.yml` and the images are rebuilt. A release signed with a key that is not in `keys/openssh-release.gpg` fails to build until the key is added. Only the newest release is built; tags of older versions stay as they were last built.
 
 The images of the current version are also rebuilt when the Ubuntu or Alpine base image changes and at least every 7 days, so distro security fixes, including those for OpenSSL, reach the current tags.
 
