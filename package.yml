@@ -12,7 +12,7 @@ upstream:
   tag-pattern: '^V_(\d+)_(\d+)_P(\d+)$'
   version-template: '{1}.{2}p{3}'
   versioning: loose
-  version: "10.7p1"
+  version: "10.7p2"
   # Most releases fix security issues, and the tarball is published with the tag.
   cooldown: 2h
   artifact:
